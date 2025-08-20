@@ -1,0 +1,13 @@
+{
+    "name": "@interview/regexp",
+    "version": "1.0.0",
+    "private": true,
+    "main": "index.ts",
+    "devDependencies": {
+        "ts-node": "^10.4.0",
+        "typescript": "^5.7.2"
+    },
+    "scripts": {
+        "start": "ts-node index.ts"
+    }
+}
